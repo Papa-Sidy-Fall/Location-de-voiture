@@ -1,0 +1,2 @@
+import{r as i}from"./index-DKZwpgGf.js";function v(){const[s,a]=i.useState([]);return i.useEffect(()=>{const t=localStorage.getItem("favorites");if(t)try{const e=JSON.parse(t);a(e.map(o=>o.id))}catch(e){console.error("Error loading favorites:",e)}},[]),{favorites:s,toggleFavorite:t=>{a(e=>{const o=e.includes(t)?e.filter(r=>r!==t):[...e,t],n=o.map(r=>({id:r,addedAt:Date.now()}));return localStorage.setItem("favorites",JSON.stringify(n)),o})},isFavorite:t=>s.includes(t)}}export{v as u};
+//# sourceMappingURL=useFavorites-E9fM0Ze5.js.map

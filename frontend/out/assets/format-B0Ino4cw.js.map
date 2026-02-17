@@ -1,0 +1,1 @@
+{"version":3,"file":"format-B0Ino4cw.js","sources":["../../src/lib/format.ts"],"sourcesContent":["export const formatPriceFCFA = (amount: number): string =>\n  new Intl.NumberFormat('fr-FR').format(amount);\n"],"names":["formatPriceFCFA","amount"],"mappings":"AAAO,MAAMA,EAAmBC,GAC9B,IAAI,KAAK,aAAa,OAAO,EAAE,OAAOA,CAAM"}
